@@ -1,0 +1,48 @@
+CYBERDUDEBIVASH BROWSER SENTINEL
+LICENSE AGREEMENT
+Version 1.0 – January 14, 2026
+
+Copyright © 2026 Cyberdudebivash Authority
+All rights reserved worldwide.
+Author / Owner: Bivash Kumar N. (Founder, Cyberdudebivash Authority)
+Contact: iambivash@cyberdudebivash.com
+Website: https://cyberdudebivash.github.io
+
+This software ("CYBERDUDEBIVASH Browser Sentinel") and all associated files, documentation, source code, binaries, updates, and derivatives (collectively, the "Software") are the exclusive intellectual property of Cyberdudebivash Authority.
+
+BY DOWNLOADING, INSTALLING, USING, COPYING, MODIFYING, DISTRIBUTING, SELLING, OR OTHERWISE DEALING WITH THE SOFTWARE, YOU AGREE TO BE BOUND BY THE TERMS OF THIS LICENSE. IF YOU DO NOT AGREE, DO NOT USE THE SOFTWARE AND DELETE ALL COPIES IMMEDIATELY.
+
+1. GRANT OF LICENSE
+Cyberdudebivash Authority grants you a limited, non-exclusive, non-transferable, revocable license to use the Software solely for lawful, ethical, and authorized security auditing purposes on your own devices or with explicit permission.
+
+2. PERMITTED USE
+- Run the Software on your own browser profiles for extension risk auditing
+- Use in freelance gigs, consulting, or internal security reviews
+- Create derivative works ONLY with prior written permission
+
+3. PROHIBITIONS
+You may NOT:
+- Reverse engineer, decompile, or derive source code
+- Distribute, sublicense, sell, or commercially exploit without license
+- Use for unlawful/malicious activity
+- Remove/alter copyright notices
+
+4. INTELLECTUAL PROPERTY
+All rights remain with Cyberdudebivash Authority. "CYBERDUDEBIVASH" is a trademark.
+
+5. NO WARRANTY – AS IS
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT ANY WARRANTY.
+
+6. LIMITATION OF LIABILITY
+CYBERDUDEBIVASH AUTHORITY SHALL NOT BE LIABLE FOR ANY DAMAGES ARISING FROM USE.
+
+7. TERMINATION
+Automatic on breach. Destroy all copies upon termination.
+
+8. GOVERNING LAW
+Laws of India. Disputes in Mysuru courts.
+
+9. CONTACT
+For licensing, support, custom versions: iambivash@cyberdudebivash.com
+
+END OF LICENSE

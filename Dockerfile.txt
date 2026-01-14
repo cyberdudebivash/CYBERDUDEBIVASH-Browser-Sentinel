@@ -1,0 +1,17 @@
+
+### 5. Dockerfile (Instant Client Deploy)
+```dockerfile
+# Dockerfile
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY browser_sentinel.py .
+
+RUN useradd -m scanneruser
+USER scanneruser
+
+ENTRYPOINT ["python", "browser_sentinel.py"]

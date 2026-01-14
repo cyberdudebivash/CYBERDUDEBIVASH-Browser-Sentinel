@@ -1,0 +1,6 @@
+# requirements.txt
+# CYBERDUDEBIVASH Browser Sentinel - Dependencies
+
+colorama==0.4.6          # Colorful console output
+pytz==2024.1             # Accurate IST timezone
+cryptography==42.0.2     # Report encryption (optional)
